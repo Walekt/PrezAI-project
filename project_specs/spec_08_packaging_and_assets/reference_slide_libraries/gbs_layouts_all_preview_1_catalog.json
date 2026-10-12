@@ -1,0 +1,191 @@
+[
+  {
+    "key": "title_table",
+    "label_text": "title_table",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 1,
+    "table_count": 1,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_body",
+    "label_text": "title_body",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 2,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_two_columns",
+    "label_text": "title_two_columns",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 3,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_three_cards",
+    "label_text": "title_three_cards",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 4,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_four_grid",
+    "label_text": "title_four_grid",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 5,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_image_right",
+    "label_text": "title_image_right",
+    "picture_count": 1,
+    "shape_count": 0,
+    "slide_no": 6,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_two_images_right",
+    "label_text": "title_two_images_right",
+    "picture_count": 2,
+    "shape_count": 0,
+    "slide_no": 7,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_three_images_right",
+    "label_text": "title_three_images_right",
+    "picture_count": 3,
+    "shape_count": 0,
+    "slide_no": 8,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_quote",
+    "label_text": "title_quote",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 9,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_bibliography",
+    "label_text": "title_bibliography",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 10,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_image_left",
+    "label_text": "title_image_left",
+    "picture_count": 1,
+    "shape_count": 0,
+    "slide_no": 11,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_two_images_left",
+    "label_text": "title_two_images_left",
+    "picture_count": 2,
+    "shape_count": 0,
+    "slide_no": 12,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_three_images_left",
+    "label_text": "title_three_images_left",
+    "picture_count": 3,
+    "shape_count": 0,
+    "slide_no": 13,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_timeline4",
+    "label_text": "title_timeline4",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 14,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_center_panel",
+    "label_text": "title_center_panel",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 15,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_hero_band",
+    "label_text": "title_hero_band",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 16,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_icon_list3",
+    "label_text": "title_icon_list3",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 17,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_bullet_symbols2",
+    "label_text": "title_bullet_symbols2",
+    "picture_count": 0,
+    "shape_count": 0,
+    "slide_no": 18,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "title_two_images_down",
+    "label_text": "title_two_images_down",
+    "picture_count": 2,
+    "shape_count": 0,
+    "slide_no": 19,
+    "table_count": 0,
+    "text_box_count": 0
+  },
+  {
+    "key": "table_and_img1",
+    "label_text": "table_and_img1",
+    "picture_count": 1,
+    "shape_count": 0,
+    "slide_no": 20,
+    "table_count": 1,
+    "text_box_count": 0
+  },
+  {
+    "key": "table_and_img2",
+    "label_text": "table_and_img2",
+    "picture_count": 2,
+    "shape_count": 0,
+    "slide_no": 21,
+    "table_count": 1,
+    "text_box_count": 0
+  }
+]

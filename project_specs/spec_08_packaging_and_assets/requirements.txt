@@ -1,0 +1,7 @@
+python-pptx>=0.6.21
+python-docx>=1.0.0
+Pillow>=9.0.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+# optional GUI
+PyQt5>=5.15.0

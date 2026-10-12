@@ -1,0 +1,214 @@
+{
+  "Графика в QT": {
+    "name": "Графика в QT",
+    "path": "/mnt/data/updated_code_v2/templates/Графика в QT.pptx",
+    "type_map": {
+      "title": [
+        1
+      ],
+      "section": [
+        2,
+        7,
+        15
+      ],
+      "text_image": [
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20
+      ],
+      "regular": [
+        4,
+        5,
+        6,
+        9,
+        16,
+        17,
+        21,
+        22
+      ],
+      "three_texts": [
+        8
+      ]
+    },
+    "library_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  "Математическая_теория_динамического_равновесия": {
+    "name": "Математическая_теория_динамического_равновесия",
+    "path": "/mnt/data/updated_code_v2/templates/Математическая_теория_динамического_равновесия.pptx",
+    "type_map": {
+      "title": [
+        1
+      ],
+      "section": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "two_texts": [
+        5
+      ]
+    },
+    "library_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "Презентация Рубцов Потапов": {
+    "name": "Презентация Рубцов Потапов",
+    "path": "/mnt/data/updated_code_v2/templates/Презентация Рубцов Потапов.pptx",
+    "type_map": {
+      "title": [
+        1
+      ],
+      "regular": [
+        2,
+        7,
+        8,
+        9
+      ],
+      "text_image": [
+        3,
+        4,
+        5,
+        6,
+        11,
+        12
+      ],
+      "section": [
+        10
+      ]
+    },
+    "library_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "джон локк (2)": {
+    "name": "джон локк (2)",
+    "path": "/mnt/data/updated_code_v2/templates/джон локк (2).pptx",
+    "type_map": {
+      "title": [
+        1
+      ],
+      "text_image": [
+        2,
+        3,
+        7
+      ],
+      "two_texts": [
+        4
+      ],
+      "three_texts": [
+        5
+      ],
+      "section": [
+        6,
+        9,
+        10
+      ],
+      "bullet_list": [
+        8
+      ]
+    },
+    "library_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "зона": {
+    "name": "зона",
+    "path": "/mnt/data/updated_code_v2/templates/зона.pptx",
+    "type_map": {
+      "title": [
+        1
+      ],
+      "section": [
+        2,
+        7,
+        12
+      ],
+      "text_image": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "three_texts": [
+        9
+      ],
+      "regular": [
+        10,
+        11
+      ]
+    },
+    "library_slide_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}

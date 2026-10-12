@@ -1,0 +1,1251 @@
+[
+  {
+    "slide_no": 1,
+    "layout_name": "Blank",
+    "title_preview": "Что нас ждет?",
+    "title_len": 13,
+    "text_box_count": 2,
+    "image_like_shapes": 3,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Group 2",
+        "shape_type": "GROUP (6)",
+        "left_in": 1.12,
+        "top_in": 5.37,
+        "w_in": 11.73,
+        "h_in": 4.76
+      },
+      {
+        "path": "1.1",
+        "name": "TextBox 3",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 5.18,
+        "w_in": 10.39,
+        "h_in": 1.17,
+        "text_preview": "Что нас ждет?"
+      },
+      {
+        "path": "1.2",
+        "name": "TextBox 4",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.08,
+        "w_in": 15.64,
+        "h_in": 4.38,
+        "text_preview": "Будущее коммуникации"
+      },
+      {
+        "path": "2",
+        "name": "Freeform 5",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 10.05,
+        "top_in": -1.32,
+        "w_in": 9.9,
+        "h_in": 8.81,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 6",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 7.99,
+        "top_in": 1.06,
+        "w_in": 1.98,
+        "h_in": 1.88,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Freeform 7",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 17.64,
+        "top_in": 7.46,
+        "w_in": 4.14,
+        "h_in": 3.96,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      }
+    ]
+  },
+  {
+    "slide_no": 2,
+    "layout_name": "Blank",
+    "title_preview": "Но все не может оставаться прежним.",
+    "title_len": 35,
+    "text_box_count": 3,
+    "image_like_shapes": 3,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 13.73,
+        "top_in": 5.4,
+        "w_in": 7.19,
+        "h_in": 7.95,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 9.4,
+        "top_in": 8.5,
+        "w_in": 2.02,
+        "h_in": 1.91,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 13.2,
+        "top_in": -1.49,
+        "w_in": 5.41,
+        "h_in": 6.26,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Group 5",
+        "shape_type": "GROUP (6)",
+        "left_in": 1.12,
+        "top_in": 1.92,
+        "w_in": 9.77,
+        "h_in": 8.21
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.48,
+        "w_in": 13.03,
+        "h_in": 5.04,
+        "text_preview": "Но все не может оставаться прежним."
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.03,
+        "w_in": 2.75,
+        "h_in": 1.48,
+        "text_preview": "01"
+      },
+      {
+        "path": "4.3",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 7.89,
+        "w_in": 8.24,
+        "h_in": 3.05,
+        "text_preview": "Презентации являются средствами коммуникации, которые могут использоваться в качестве демонстраций, лекций, выступлений, докладов и многого другого. В большинстве случаев они предс"
+      }
+    ]
+  },
+  {
+    "slide_no": 3,
+    "layout_name": "Blank",
+    "title_preview": "Коммуникация является центральным элементом | нашего образа жизни.",
+    "title_len": 64,
+    "text_box_count": 2,
+    "image_like_shapes": 3,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 4.5,
+        "top_in": -3.68,
+        "w_in": 10.24,
+        "h_in": 9.8,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 16.01,
+        "top_in": 3.04,
+        "w_in": 2.41,
+        "h_in": 2.29,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 17.64,
+        "top_in": 8.0,
+        "w_in": 5.65,
+        "h_in": 5.35,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Group 5",
+        "shape_type": "GROUP (6)",
+        "left_in": 1.12,
+        "top_in": 6.41,
+        "w_in": 11.2,
+        "h_in": 3.72
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 1.58,
+        "w_in": 14.93,
+        "h_in": 3.38,
+        "text_preview": "Коммуникация является центральным элементом | нашего образа жизни."
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.08,
+        "w_in": 10.61,
+        "h_in": 0.92,
+        "text_preview": "Что нас ждет?"
+      }
+    ]
+  },
+  {
+    "slide_no": 4,
+    "layout_name": "Blank",
+    "title_preview": "Как мы будем коммуницировать | в будущем?",
+    "title_len": 39,
+    "text_box_count": 2,
+    "image_like_shapes": 3,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 0.81,
+        "top_in": 7.68,
+        "w_in": 2.85,
+        "h_in": 2.7,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -1.33,
+        "top_in": -0.6,
+        "w_in": 5.71,
+        "h_in": 5.09,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 3.6,
+        "top_in": 3.38,
+        "w_in": 6.23,
+        "h_in": 5.95,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "TextBox 5",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 11.19,
+        "top_in": 6.23,
+        "w_in": 7.69,
+        "h_in": 3.07,
+        "text_preview": "Как мы будем коммуницировать | в будущем?"
+      },
+      {
+        "path": "5",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 17.26,
+        "top_in": 1.14,
+        "w_in": 1.62,
+        "h_in": 1.11,
+        "text_preview": "02"
+      }
+    ]
+  },
+  {
+    "slide_no": 5,
+    "layout_name": "Blank",
+    "title_preview": "Вот некоторые предсказания",
+    "title_len": 26,
+    "text_box_count": 1,
+    "image_like_shapes": 4,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 5.63,
+        "top_in": 1.48,
+        "w_in": 8.74,
+        "h_in": 8.29,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -3.44,
+        "top_in": 5.59,
+        "w_in": 8.02,
+        "h_in": 7.14,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "TextBox 4",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 4.22,
+        "top_in": 5.14,
+        "w_in": 11.55,
+        "h_in": 0.97,
+        "text_preview": "Вот некоторые предсказания"
+      },
+      {
+        "path": "4",
+        "name": "Freeform 5",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 14.17,
+        "top_in": -1.0,
+        "w_in": 4.45,
+        "h_in": 4.25,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "5",
+        "name": "Freeform 6",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 19.13,
+        "top_in": 10.04,
+        "w_in": 4.45,
+        "h_in": 4.25,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      }
+    ]
+  },
+  {
+    "slide_no": 6,
+    "layout_name": "Blank",
+    "title_preview": "Виртуальное присутствие",
+    "title_len": 23,
+    "text_box_count": 7,
+    "image_like_shapes": 2,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "TextBox 2",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 4.0,
+        "top_in": 2.31,
+        "w_in": 8.45,
+        "h_in": 0.82,
+        "text_preview": "Виртуальное присутствие"
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -3.03,
+        "top_in": 6.42,
+        "w_in": 6.75,
+        "h_in": 6.46,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Group 4",
+        "shape_type": "GROUP (6)",
+        "left_in": 4.08,
+        "top_in": 4.4,
+        "w_in": 4.14,
+        "h_in": 3.9
+      },
+      {
+        "path": "3.1",
+        "name": "TextBox 5",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.05,
+        "w_in": 5.52,
+        "h_in": 2.04,
+        "text_preview": "Вот некоторые предсказания"
+      },
+      {
+        "path": "3.2",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.43,
+        "w_in": 5.52,
+        "h_in": 2.98,
+        "text_preview": "Нынешние тенденции в области виртуального присутствия обеспечат основу для действительно иммерсионной коммуникации, которая будет направлена на то, чтобы не выходить за пределы вре"
+      },
+      {
+        "path": "4",
+        "name": "Group 7",
+        "shape_type": "GROUP (6)",
+        "left_in": 9.41,
+        "top_in": 4.4,
+        "w_in": 4.14,
+        "h_in": 4.74
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.05,
+        "w_in": 5.52,
+        "h_in": 2.04,
+        "text_preview": "Что ожидает нас?"
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 9",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.42,
+        "w_in": 5.52,
+        "h_in": 3.48,
+        "text_preview": "Следующее поколение голографических сообщений вскоре изменит то, как мы работаем и проводим встречи на рабочем месте, значительно объединив географически разбросанных сотрудников."
+      },
+      {
+        "path": "5",
+        "name": "Group 10",
+        "shape_type": "GROUP (6)",
+        "left_in": 14.73,
+        "top_in": 4.4,
+        "w_in": 4.14,
+        "h_in": 4.32
+      },
+      {
+        "path": "5.1",
+        "name": "TextBox 11",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.05,
+        "w_in": 5.52,
+        "h_in": 2.04,
+        "text_preview": "Будущее технологии"
+      },
+      {
+        "path": "5.2",
+        "name": "TextBox 12",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.43,
+        "w_in": 5.52,
+        "h_in": 3.6,
+        "text_preview": "При наличии голографических аватаров и изображений в 3D, офисы могут значительно снизить стоимость перевозки сотрудников, максимально снизив риск негативного воздействия аэрокосмич"
+      },
+      {
+        "path": "6",
+        "name": "Freeform 13",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -1.05,
+        "top_in": 0.37,
+        "w_in": 2.41,
+        "h_in": 2.29,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      }
+    ]
+  },
+  {
+    "slide_no": 7,
+    "layout_name": "Blank",
+    "title_preview": "Распространение | чат-ботов",
+    "title_len": 25,
+    "text_box_count": 2,
+    "image_like_shapes": 3,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 7.49,
+        "top_in": 7.84,
+        "w_in": 2.98,
+        "h_in": 2.83,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -2.04,
+        "top_in": 0.07,
+        "w_in": 10.83,
+        "h_in": 9.64,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "TextBox 4",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 5.7,
+        "top_in": 3.96,
+        "w_in": 5.8,
+        "h_in": 1.65,
+        "text_preview": "Распространение | чат-ботов"
+      },
+      {
+        "path": "4",
+        "name": "Freeform 5",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 7.75,
+        "top_in": 0.33,
+        "w_in": 1.66,
+        "h_in": 1.59,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "5",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 13.15,
+        "top_in": 2.89,
+        "w_in": 4.95,
+        "h_in": 4.89,
+        "text_preview": "В будущем будет существовать способ автоматизации ответов на основе заранее написанных ключевых слов и с помощью машинного обучения. |  | Презентации являются средствами коммуникации, "
+      }
+    ]
+  },
+  {
+    "slide_no": 8,
+    "layout_name": "Blank",
+    "title_preview": "Подъем расширенной реальности",
+    "title_len": 29,
+    "text_box_count": 7,
+    "image_like_shapes": 2,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -2.21,
+        "top_in": 9.01,
+        "w_in": 4.72,
+        "h_in": 4.47,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "TextBox 3",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 2.94,
+        "top_in": 2.61,
+        "w_in": 14.12,
+        "h_in": 1.03,
+        "text_preview": "Подъем расширенной реальности"
+      },
+      {
+        "path": "3",
+        "name": "Group 4",
+        "shape_type": "GROUP (6)",
+        "left_in": 2.41,
+        "top_in": 5.0,
+        "w_in": 4.18,
+        "h_in": 3.75
+      },
+      {
+        "path": "3.1",
+        "name": "TextBox 5",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.03,
+        "w_in": 5.57,
+        "h_in": 1.95,
+        "text_preview": "Вот некоторые предсказания"
+      },
+      {
+        "path": "3.2",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.34,
+        "w_in": 5.57,
+        "h_in": 2.73,
+        "text_preview": "Пора смотреть на мир и взаимодействовать с ним по-другому. Сейчас мы можем находиться в расширенной реальности в рамках игр, но это гораздо больше, чем развлечения."
+      },
+      {
+        "path": "4",
+        "name": "Group 7",
+        "shape_type": "GROUP (6)",
+        "left_in": 7.91,
+        "top_in": 5.0,
+        "w_in": 4.18,
+        "h_in": 3.35
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.03,
+        "w_in": 5.57,
+        "h_in": 1.95,
+        "text_preview": "Что ожидает нас?"
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 9",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.34,
+        "w_in": 5.57,
+        "h_in": 2.59,
+        "text_preview": "Реальное использование расширенной реальности возможно при проведении медицинской подготовки, обучения в классах , в логистике для бизнеса и в индустрии туризма."
+      },
+      {
+        "path": "5",
+        "name": "Group 10",
+        "shape_type": "GROUP (6)",
+        "left_in": 13.42,
+        "top_in": 5.0,
+        "w_in": 4.18,
+        "h_in": 3.75
+      },
+      {
+        "path": "5.1",
+        "name": "TextBox 11",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": -0.03,
+        "w_in": 5.57,
+        "h_in": 1.95,
+        "text_preview": "Будущее технологии"
+      },
+      {
+        "path": "5.2",
+        "name": "TextBox 12",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.33,
+        "w_in": 5.57,
+        "h_in": 3.14,
+        "text_preview": "Расширенная реальность - это новый игрок в экономике технологий. Мы можем ожидать только дальнейших инноваций и улучшений в этой области коммуникации."
+      },
+      {
+        "path": "6",
+        "name": "Freeform 13",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 16.58,
+        "top_in": -1.73,
+        "w_in": 5.7,
+        "h_in": 5.45,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      }
+    ]
+  },
+  {
+    "slide_no": 9,
+    "layout_name": "Blank",
+    "title_preview": "Полная эмуляция мозга",
+    "title_len": 21,
+    "text_box_count": 3,
+    "image_like_shapes": 3,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 10.05,
+        "top_in": -1.32,
+        "w_in": 9.9,
+        "h_in": 8.81,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 7.99,
+        "top_in": 1.06,
+        "w_in": 1.98,
+        "h_in": 1.88,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 17.64,
+        "top_in": 7.46,
+        "w_in": 4.14,
+        "h_in": 3.96,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Group 5",
+        "shape_type": "GROUP (6)",
+        "left_in": 1.12,
+        "top_in": 3.21,
+        "w_in": 9.77,
+        "h_in": 6.92
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.43,
+        "w_in": 13.03,
+        "h_in": 3.37,
+        "text_preview": "Полная эмуляция мозга"
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.03,
+        "w_in": 2.75,
+        "h_in": 1.48,
+        "text_preview": "03"
+      },
+      {
+        "path": "4.3",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 6.17,
+        "w_in": 8.24,
+        "h_in": 3.05,
+        "text_preview": "Презентации являются средствами коммуникации, которые могут использоваться в качестве демонстраций, лекций, выступлений, докладов и многого другого. В большинстве случаев они предс"
+      }
+    ]
+  },
+  {
+    "slide_no": 10,
+    "layout_name": "Blank",
+    "title_preview": "Интерфейс между мозгом и компьютером",
+    "title_len": 36,
+    "text_box_count": 2,
+    "image_like_shapes": 1,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 0.0,
+        "top_in": 0.0,
+        "w_in": 8.96,
+        "h_in": 11.25,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "TextBox 3",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 10.0,
+        "top_in": 1.12,
+        "w_in": 8.88,
+        "h_in": 1.85,
+        "text_preview": "Интерфейс между мозгом и компьютером"
+      },
+      {
+        "path": "3",
+        "name": "TextBox 4",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 10.0,
+        "top_in": 6.98,
+        "w_in": 8.88,
+        "h_in": 3.14,
+        "text_preview": "В будущем будет существовать способ автоматизации ответов на основе заранее написанных ключевых слов и с помощью машинного обучения. |  | Презентации являются средствами коммуникации, "
+      }
+    ]
+  },
+  {
+    "slide_no": 11,
+    "layout_name": "Blank",
+    "title_preview": "Цифровая телепатия",
+    "title_len": 18,
+    "text_box_count": 2,
+    "image_like_shapes": 1,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "TextBox 2",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.12,
+        "top_in": 1.12,
+        "w_in": 8.88,
+        "h_in": 2.53,
+        "text_preview": "Цифровая телепатия"
+      },
+      {
+        "path": "2",
+        "name": "TextBox 3",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.12,
+        "top_in": 7.02,
+        "w_in": 6.58,
+        "h_in": 3.11,
+        "text_preview": "В будущем будет существовать способ автоматизации ответов на основе заранее написанных ключевых слов и с помощью машинного обучения. |  | Презентации являются средствами коммуникации, "
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 11.04,
+        "top_in": 0.0,
+        "w_in": 8.96,
+        "h_in": 11.25,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      }
+    ]
+  },
+  {
+    "slide_no": 12,
+    "layout_name": "Blank",
+    "title_preview": "Автоматический | перевод",
+    "title_len": 22,
+    "text_box_count": 2,
+    "image_like_shapes": 4,
+    "is_bullets_like": true,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 16.67,
+        "top_in": 8.24,
+        "w_in": 2.67,
+        "h_in": 2.53,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 14.95,
+        "top_in": -2.42,
+        "w_in": 6.11,
+        "h_in": 5.84,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -2.58,
+        "top_in": 7.0,
+        "w_in": 8.56,
+        "h_in": 7.62,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Freeform 5",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -0.83,
+        "top_in": 0.57,
+        "w_in": 3.17,
+        "h_in": 3.03,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "5",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 4.07,
+        "top_in": 4.22,
+        "w_in": 5.8,
+        "h_in": 1.75,
+        "text_preview": "Автоматический | перевод"
+      },
+      {
+        "path": "6",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 10.77,
+        "top_in": 3.44,
+        "w_in": 4.95,
+        "h_in": 4.33,
+        "text_preview": "Вам больше не будет нужно изучать иностранный язык для общения с другими |  | Презентации - это средства коммуникации, которые могут использоваться в качестве демонстраций, лекций, выс"
+      }
+    ]
+  },
+  {
+    "slide_no": 13,
+    "layout_name": "Blank",
+    "title_preview": "Распространение чат-ботов",
+    "title_len": 25,
+    "text_box_count": 5,
+    "image_like_shapes": 0,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Group 2",
+        "shape_type": "GROUP (6)",
+        "left_in": 0.0,
+        "top_in": 0.0,
+        "w_in": 7.46,
+        "h_in": 11.25
+      },
+      {
+        "path": "1.1",
+        "name": "Picture 3",
+        "shape_type": "PICTURE (13)",
+        "left_in": 0.0,
+        "top_in": 0.0,
+        "w_in": 9.94,
+        "h_in": 7.5
+      },
+      {
+        "path": "1.2",
+        "name": "Picture 4",
+        "shape_type": "PICTURE (13)",
+        "left_in": 0.0,
+        "top_in": 7.5,
+        "w_in": 9.94,
+        "h_in": 7.5
+      },
+      {
+        "path": "2",
+        "name": "TextBox 5",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 8.54,
+        "top_in": 1.14,
+        "w_in": 8.22,
+        "h_in": 2.33,
+        "text_preview": "Распространение чат-ботов"
+      },
+      {
+        "path": "3",
+        "name": "Group 6",
+        "shape_type": "GROUP (6)",
+        "left_in": 8.54,
+        "top_in": 5.62,
+        "w_in": 4.25,
+        "h_in": 4.5
+      },
+      {
+        "path": "3.1",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.01,
+        "w_in": 5.66,
+        "h_in": 3.99,
+        "text_preview": "Презентации являются средствами коммуникации, которые могут использоваться в качестве демонстраций, лекций, выступлений, докладов и многого другого. В большинстве случаев они демон"
+      },
+      {
+        "path": "3.2",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.03,
+        "w_in": 5.66,
+        "h_in": 1.48,
+        "text_preview": "01"
+      },
+      {
+        "path": "4",
+        "name": "Group 9",
+        "shape_type": "GROUP (6)",
+        "left_in": 14.63,
+        "top_in": 5.62,
+        "w_in": 4.25,
+        "h_in": 4.5
+      },
+      {
+        "path": "4.1",
+        "name": "TextBox 10",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 2.01,
+        "w_in": 5.66,
+        "h_in": 3.99,
+        "text_preview": "Презентации являются средствами коммуникации, которые могут использоваться в качестве демонстраций, лекций, выступлений, докладов и многого другого. В большинстве случаев они демон"
+      },
+      {
+        "path": "4.2",
+        "name": "TextBox 11",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.03,
+        "w_in": 5.66,
+        "h_in": 1.48,
+        "text_preview": "02"
+      }
+    ]
+  },
+  {
+    "slide_no": 14,
+    "layout_name": "Blank",
+    "title_preview": "Электронные документы",
+    "title_len": 21,
+    "text_box_count": 4,
+    "image_like_shapes": 3,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 12.65,
+        "top_in": -3.59,
+        "w_in": 7.69,
+        "h_in": 6.84,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 8.74,
+        "top_in": 9.42,
+        "w_in": 2.78,
+        "h_in": 2.64,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 14.19,
+        "top_in": 3.58,
+        "w_in": 7.5,
+        "h_in": 7.18,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "TextBox 5",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.12,
+        "top_in": 1.12,
+        "w_in": 10.1,
+        "h_in": 1.04,
+        "text_preview": "Электронные документы"
+      },
+      {
+        "path": "5",
+        "name": "TextBox 6",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.12,
+        "top_in": 9.02,
+        "w_in": 1.62,
+        "h_in": 1.11,
+        "text_preview": "04"
+      },
+      {
+        "path": "6",
+        "name": "TextBox 7",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.12,
+        "top_in": 3.36,
+        "w_in": 4.14,
+        "h_in": 2.24,
+        "text_preview": "Нынешние тенденции в области виртуального присутствия обеспечат основу для действительно иммерсионной коммуникации, которая будет направлена на то, чтобы не выходить за пределы вре"
+      },
+      {
+        "path": "7",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 7.08,
+        "top_in": 3.36,
+        "w_in": 4.14,
+        "h_in": 2.24,
+        "text_preview": "Нынешние тенденции в области виртуального присутствия обеспечат основу для действительно иммерсионной коммуникации, которая будет направлена на то, чтобы не выходить за пределы вре"
+      }
+    ]
+  },
+  {
+    "slide_no": 15,
+    "layout_name": "Blank",
+    "title_preview": "«вставьте сюда цитату или ценное предложение».",
+    "title_len": 46,
+    "text_box_count": 2,
+    "image_like_shapes": 5,
+    "is_bullets_like": false,
+    "shapes": [
+      {
+        "path": "1",
+        "name": "Freeform 2",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 8.56,
+        "top_in": 9.88,
+        "w_in": 2.85,
+        "h_in": 2.7,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "2",
+        "name": "Freeform 3",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 1.78,
+        "top_in": -2.82,
+        "w_in": 4.27,
+        "h_in": 4.04,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "3",
+        "name": "Freeform 4",
+        "shape_type": "FREEFORM (5)",
+        "left_in": -3.4,
+        "top_in": 4.57,
+        "w_in": 9.05,
+        "h_in": 8.65,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "4",
+        "name": "Freeform 5",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 12.29,
+        "top_in": -3.44,
+        "w_in": 8.56,
+        "h_in": 7.62,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "5",
+        "name": "Freeform 6",
+        "shape_type": "FREEFORM (5)",
+        "left_in": 14.46,
+        "top_in": 5.71,
+        "w_in": 6.71,
+        "h_in": 7.77,
+        "style": {
+          "fill_type": "PICTURE (6)"
+        }
+      },
+      {
+        "path": "6",
+        "name": "Group 7",
+        "shape_type": "GROUP (6)",
+        "left_in": 4.03,
+        "top_in": 4.17,
+        "w_in": 11.93,
+        "h_in": 2.92
+      },
+      {
+        "path": "6.1",
+        "name": "TextBox 8",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 0.0,
+        "top_in": 0.08,
+        "w_in": 15.91,
+        "h_in": 2.05,
+        "text_preview": "«вставьте сюда цитату или ценное предложение»."
+      },
+      {
+        "path": "6.2",
+        "name": "TextBox 9",
+        "shape_type": "TEXT_BOX (17)",
+        "left_in": 1.78,
+        "top_in": 3.11,
+        "w_in": 12.35,
+        "h_in": 0.77,
+        "text_preview": "— цитата"
+      }
+    ]
+  }
+]

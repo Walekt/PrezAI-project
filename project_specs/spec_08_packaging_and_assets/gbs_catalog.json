@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "source": "templates.zip + Каллиграфия (2).pptx + curated rare layouts",
+    "observed_type_counts": {
+      "text_image": 76,
+      "two_texts": 39,
+      "regular": 22,
+      "three_texts": 21,
+      "four_texts": 10,
+      "bullet_list": 1
+    },
+    "note": "ГБС сочетает частые паттерны и редкие удачные композиции ('роза среди навоза'): comparison, side-note, stat duo, timeline, image-caption, callout-right, hero-band, matrix 2x2, problem-solution, а также layouts на основе фигур/бейджей/символьных списков. Вдохновлено templates.zip, включая prostoy-risunok.pptx (3 numbered cards), джон локк (2).pptx (comparison + decorative shapes), СЕМЕСТРОВАЯ РАБОТА.pptx (step badges), ИСТОРИЯ...pptx (people grid), а также shape-heavy slides с символами и карточками. Это не клоны конкретных слайдов, а собственные генерируемые layouts на фоне шаблона.",
+    "approved_only": true,
+    "approved_keys": [
+      "title_table",
+      "title_body",
+      "title_two_columns",
+      "title_three_cards",
+      "title_four_grid",
+      "title_image_right",
+      "title_two_images_right",
+      "title_three_images_right",
+      "title_quote",
+      "title_bibliography",
+      "title_image_left",
+      "title_two_images_left",
+      "title_three_images_left",
+      "title_timeline4",
+      "title_center_panel",
+      "title_checklist",
+      "title_hero_band",
+      "title_story_split",
+      "title_icon_list3",
+      "title_symbol_columns3",
+      "title_people_grid6",
+      "title_bullet_symbols2",
+      "title_two_images_down"
+    ]
+  },
+  "layouts": [
+    {
+      "key": "title_body",
+      "label": "Заголовок + текст",
+      "derived_from": [
+        "regular"
+      ]
+    },
+    {
+      "key": "title_two_columns",
+      "label": "Заголовок + 2 блока",
+      "derived_from": [
+        "two_texts",
+        "Каллиграфия(2): двублочный слайд"
+      ]
+    },
+    {
+      "key": "title_three_cards",
+      "label": "Заголовок + 3 карточки",
+      "derived_from": [
+        "three_texts"
+      ]
+    },
+    {
+      "key": "title_four_grid",
+      "label": "Заголовок + 4 блока",
+      "derived_from": [
+        "four_texts"
+      ]
+    },
+    {
+      "key": "title_matrix2x2",
+      "label": "Заголовок + 2x2 матрица",
+      "derived_from": [
+        "редкие grid layouts"
+      ]
+    },
+    {
+      "key": "title_image_right",
+      "label": "Заголовок + текст + изображение справа",
+      "derived_from": [
+        "text_image"
+      ]
+    },
+    {
+      "key": "title_image_left",
+      "label": "Заголовок + текст + изображение слева",
+      "derived_from": [
+        "редкие hero/image layouts"
+      ]
+    },
+    {
+      "key": "title_image_caption",
+      "label": "Изображение + подпись + текст",
+      "derived_from": [
+        "image-caption layouts"
+      ]
+    },
+    {
+      "key": "title_process3",
+      "label": "Заголовок + 3 шага",
+      "derived_from": [
+        "three_texts",
+        "process-like internet templates"
+      ]
+    },
+    {
+      "key": "title_timeline4",
+      "label": "Заголовок + 4 этапа",
+      "derived_from": [
+        "редкие timeline layouts"
+      ]
+    },
+    {
+      "key": "title_comparison",
+      "label": "Заголовок + сравнение 2 колонок",
+      "derived_from": [
+        "редкие comparison layouts"
+      ]
+    },
+    {
+      "key": "title_problem_solution",
+      "label": "Проблема / решение",
+      "derived_from": [
+        "comparison + editorial layouts"
+      ]
+    },
+    {
+      "key": "title_side_note",
+      "label": "Заголовок + боковая плашка + текст",
+      "derived_from": [
+        "editorial/callout layouts"
+      ]
+    },
+    {
+      "key": "title_callout_right",
+      "label": "Текст + акцентная карточка справа",
+      "derived_from": [
+        "callout layouts"
+      ]
+    },
+    {
+      "key": "title_stat_duo",
+      "label": "Заголовок + 2 акцентных карточки",
+      "derived_from": [
+        "metric/stat layouts"
+      ]
+    },
+    {
+      "key": "title_facts_strip",
+      "label": "Заголовок + лента фактов",
+      "derived_from": [
+        "rare fact-strip layouts"
+      ]
+    },
+    {
+      "key": "title_center_panel",
+      "label": "Заголовок + центральная панель",
+      "derived_from": [
+        "hero/quote layouts"
+      ]
+    },
+    {
+      "key": "title_hero_band",
+      "label": "Заголовок + широкая акцентная полоса",
+      "derived_from": [
+        "hero statement layouts"
+      ]
+    },
+    {
+      "key": "title_quote",
+      "label": "Акцент / цитата",
+      "derived_from": [
+        "regular",
+        "hero slides"
+      ]
+    },
+    {
+      "key": "title_story_split",
+      "label": "Вводный тезис + основной текст",
+      "derived_from": [
+        "editorial split layouts"
+      ]
+    },
+    {
+      "key": "title_checklist",
+      "label": "Заголовок + чеклист",
+      "derived_from": [
+        "checklist layouts"
+      ]
+    },
+    {
+      "key": "title_bibliography",
+      "label": "Источники / список",
+      "derived_from": [
+        "bullet_list",
+        "literature-like slides"
+      ]
+    },
+    {
+      "key": "title_icon_list3",
+      "label": "Иконки + 3 пункта",
+      "derived_from": [
+        "shape-heavy icon lists",
+        "prostoy-risunok: numbered cards"
+      ]
+    },
+    {
+      "key": "title_symbol_columns3",
+      "label": "3 колонки с символами",
+      "derived_from": [
+        "rare symbol columns",
+        "decorative shape layouts"
+      ]
+    },
+    {
+      "key": "title_badge_steps4",
+      "label": "4 шага с бейджами",
+      "derived_from": [
+        "СЕМЕСТРОВАЯ РАБОТА: step badges"
+      ]
+    },
+    {
+      "key": "title_pill_list",
+      "label": "Список с плашками",
+      "derived_from": [
+        "editorial list + badges"
+      ]
+    },
+    {
+      "key": "title_ribbon_steps4",
+      "label": "Лента шагов",
+      "derived_from": [
+        "timeline/process layouts"
+      ]
+    },
+    {
+      "key": "title_hex_cards3",
+      "label": "3 шестиугольные карточки",
+      "derived_from": [
+        "shape-heavy card layouts"
+      ]
+    },
+    {
+      "key": "title_people_grid6",
+      "label": "Сетка 6 подписей",
+      "derived_from": [
+        "ИСТОРИЯ...: gallery/person grid"
+      ]
+    },
+    {
+      "key": "title_bullet_symbols2",
+      "label": "2 колонки со значками",
+      "derived_from": [
+        "symbol lists",
+        "comparison/list hybrid"
+      ]
+    }
+  ]
+}
